@@ -728,3 +728,61 @@ footer .social-links i {
 .breadcrumb{
     background-color: transparent;
 }
+
+.list-none{
+    list-style: none;
+}
+#main-menu {
+    background-color: #2E3039;
+    position: sticky;
+    top: 0;
+}
+
+.list-group-item {
+    background-color: var(--white-color);
+    border: none;
+}
+
+a.list-group-item {
+    color: var(--text-color);
+    border-bottom: 1px solid rgb(216, 216, 216);
+}
+
+a.list-group-item:hover,
+a.list-group-item:focus {
+    background-color: var(--secondary-color);
+    color: var(--white-color);
+}
+
+a.list-group-item.active,
+a.list-group-item.active:hover,
+a.list-group-item.active:focus {
+    color: #FFF;
+    background-color: var(--secondary-color);
+    border: none;
+}
+
+.list-group-item:first-child,
+.list-group-item:last-child {
+    border-radius: 0;
+}
+
+.list-group-level1 .list-group-item {
+    padding-left:30px;
+}
+
+.list-group-level2 .list-group-item {
+    padding-left:60px;
+}
+.list-group-level1 .list-group-item {
+   background-color: #f3f3f3;
+}
+
+
+.about-page-img{
+    height: 300px;
+    width: 100%;
+}
+.about-page-img img{
+    object-fit: cover;
+}
