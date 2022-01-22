@@ -36,23 +36,54 @@
                             </div>
                         </div>
                         <div class="col-lg-6">
-                            <div class="social-links d-flex align-items-center float-lg-right">
-                                <i class="fab fa-facebook-f"></i>
-                                <i class="fab fa-skype"></i>
-                                <i class="fab fa-twitter"></i>
-                                <i class="fab fa-google"></i>
+                            <div class="d-flex align-items-center justify-content-end">
+
+                                <!-- <div class="social-links d-flex align-items-center float-lg-right ml-3">
+                                    <i class="fab fa-facebook-f"></i>
+                                    <i class="fab fa-skype"></i>
+                                    <i class="fab fa-twitter"></i>
+                                    <i class="fab fa-google"></i>
+                                </div> -->
+                                <div class="language">
+                                    <div class="nav-wrapper">
+                                        <div class="sl-nav">
+
+                                            <ul>
+                                                <li> <img src="./image/nepalflag.ico" alt="" class="h-20"
+                                                        style="margin-top: -5px;"> <span>Nepali</span> <i
+                                                        class="fa fa-angle-down" aria-hidden="true"></i>
+                                                    <div class="triangle"></div>
+                                                    <ul>
+                                                        <li> <img src="./image/nepalflag.ico" alt="" class="h-20"> <span
+                                                                class="active">Nepali</span></li>
+                                                        <li> <img src="./image/flag-us.png" alt="" class="h-20">
+                                                            <span>English</span></li>
+                                                    </ul>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
                             </div>
+
                         </div>
                     </div>
                 </div>
                 <div class="top-nav-2 mt-2 d-flex align-items-center justify-content-between">
                     <div class="logo">
                         <img src="./image/Communist_Party_of_Nepal_(Unified_Socialist)_logo.png" alt="" class="h-120">
+                        <img src="./image/logo-cpnus.png" alt="" class="h-74">
                     </div>
-                    <div class="phone d-flex align-items-center">
+                    <div class="social-links d-flex align-items-center float-lg-right ml-3">
+                        <i class="fab fa-facebook-f"></i>
+                        <i class="fab fa-skype"></i>
+                        <i class="fab fa-twitter"></i>
+                        <i class="fab fa-google"></i>
+                    </div>
+                    <!-- <div class="phone d-flex align-items-center">
                         <i class="fas fa-phone-alt"></i>
                         <div class="ml-2">+977-01-4233108</div>
-                    </div>
+                    </div> -->
 
                 </div>
             </header>
@@ -73,8 +104,18 @@
                     <li class="nav-item ">
                         <a class="nav-link" href="#">हाम्रो पार्टी बारे</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">नेतृत्व</a>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink1" role="button"
+                            data-toggle="dropdown" aria-expanded="false">
+                            नेतृत्व
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                            <a class="dropdown-item" href="#"> केन्द्रीय कमिटी</a>
+                            <a class="dropdown-item" href="#"> केन्द्रीय निकायहरु</a>
+                            <a class="dropdown-item" href="#">प्रदेश नेतृत्व</a>
+                            <a class="dropdown-item" href="#">जिल्ला नेतृत्व</a>
+                        </div>
+
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#">हाम्रो इतिहास</a>
@@ -93,11 +134,30 @@
                             <a class="dropdown-item" href="#">भिडिओ ग्यालरी</a>
                         </div>
                     </li>
+
+                    <a class="nav-link btn-pcr btn-glow" href="#">आवेदन फारम</a>
+
                 </ul>
             </div>
         </div>
 
     </nav>
+    <div class="news-update">
+        <div class="news">
+            <span class="fs-14">ताजा खबर</span>
+        </div>
+        <p class="text">
+            <marquee direction="left" scrollamount="4" direction=”right” onmouseover="stop()" onmouseout="start()">
+                <span>•
+                    काठमाडौं उपत्यकामा जोर–बिजोर नम्बर प्लेटको नियम फिर्ता भएको छ</span>
+                <span> &nbsp;•
+                    सत्तारुढ गठबन्धनले तीनवटा निर्वाचनको समयावधिमा अन्योलताका बीच कानुनविद्सँग परामर्श गर्ने भएको
+                    छ</span>
+                <span> &nbsp;• नेपाल आयलले भन्यो दिवालिया, अझै भाउ बढ्ने अनुमान</span>
+                <span> &nbsp;• UK ले Omicron उप-वंशलाई अनुसन्धान अन्तर्गत एक संस्करण तोक्छ</span>
+            </marquee>
+        </p>
+    </div>
     <div class="slider">
         <div class="swiper mySwiper">
             <div class="swiper-wrapper">
@@ -113,6 +173,7 @@
         </div>
     </div>
 
+
     <section class="mt-5 pt-4 pb-4">
         <div class="container">
             <div class="row">
@@ -120,50 +181,54 @@
                     <div class="topic card text-center py-4 br-10 text-primary">
                         <i class="far fa-question-circle fs-50"></i>
                         <h5 class="font-weight-bold pt-4">हाम्रो पार्टी बारे</h5>
-    
+
                     </div>
                 </div>
                 <div class="col-lg-3 col-sm-6 col-12">
                     <div class="topic card text-center py-4 br-10 text-primary">
                         <i class="far fa-file-alt fs-50"></i>
                         <h5 class="font-weight-bold pt-4">दस्तावेजहरु</h5>
-    
+
                     </div>
                 </div>
                 <div class="col-lg-3 col-sm-6 col-12">
                     <div class="topic card text-center py-4 br-10 text-primary">
                         <i class="far fa-images fs-50"></i>
                         <h5 class="font-weight-bold pt-4">फोटो ग्यालरी</h5>
-    
+
                     </div>
                 </div>
                 <div class="col-lg-3 col-sm-6 col-12">
                     <div class="topic card text-center py-4 br-10 text-primary">
                         <i class="far fa-play-circle fs-50"></i>
                         <h5 class="font-weight-bold pt-4">भिडिओ ग्यालरी</h5>
-    
+
                     </div>
                 </div>
-               
-                
+
+
             </div>
         </div>
-        
+
     </section>
     <section class="about-section mt-5 pt-5 bg-white">
         <div class="container">
             <div class="row">
                 <div class="col-md-6 col-12">
                     <div class="mt-4">
-                        <h2 class="text-secondary font-weight-bold">नेपाल कम्युनिष्ट पार्टी</h2>
-                    <p>
-                        नेपाल कम्युनिष्ट पार्टी को नाममा पहिलो पर्चा २००६ बैशाख १२ प्रकाशन गरेर नेपाल कम्युनिष्ट पार्टीको गर्भाधान भयो । बैशाख १८ गते पार्टीको संस्थापक महामन्त्री कमरेड पुष्पलाललाई चयन गर्दै, कमरेड निरञ्जन गोविन्द वैद्य, कमरेड नारायण विलास जोशी, कमरेड नरबहादुर कर्माचार्य र दुर्गादेवी श्रेष्ठ संस्थापक सदस्य भए । भाद्र ३० मा पार्टीको केन्द्रीय सङ्गठन समिति, विधान र घोषणापत्र जारी गर्दै विधिवत २००६ भाद्र ३० गतेलाई नेपालमा कम्युनिष्ट पार्टी स्थापना भएको घोषणा गरियो । किसान, मजदुर, महिला, विद्यार्थीको हितको सुनिश्चितताका संगठित हुनका लागि पहिलो पर्चामा नै आह्वान गरिएको थियो । १७ चैत्र, २०६९ मा नेकपा (माले) समाजवादी, नेकपा एकिकृत, नेकपा (संयुक्त माक्र्सवादी), माक्र्सवादी कम्युनिष्ट पार्टी र नेकपा (माले विद्रोही) समूह मिलेर नेपाल कम्युनिष्ट पार्टी निर्माण भएको कुरा नेपाल कम्युनिष्ट आन्दोलनको इतिहासमा अंकित भइसकेको छ | पार्टी निर्माण लगत्तै गण्डकी–धौलागिरी (माले) दलसमेत यो पार्टीमा नेकपाको अध्यक्षमा केपी ओली र प्रचण्ड छन् ।
-                    </p>
+                        <h2 class="text-secondary font-weight-bold">अध्यक्षको मन्तव्य</h2>
+                        <p>Lorem Ipsum मुद्रण र टाइपसेटिंग उद्योगको केवल डमी पाठ हो। लोरेम इप्सम 1500 को दशकदेखि
+                            उद्योगको मानक डमी पाठ भएको छ, जब एक अज्ञात प्रिन्टरले टाइपको ग्याली लियो र यसलाई टाइप नमूना
+                            पुस्तक बनाउन स्क्याम्बल गर्यो। यो पाँच शताब्दी मात्र होइन, तर इलेक्ट्रोनिक टाइपसेटिङमा छलांग
+                            पनि बाँचेको छ, अनिवार्य रूपमा अपरिवर्तित बाँकी छ। यो 1960 मा Lorem Ipsum खण्डहरू सहित
+                            Letraset पानाहरू, र हालैमा Lorem Ipsum को संस्करणहरू सहित Aldus PageMaker जस्ता डेस्कटप
+                            प्रकाशन सफ्टवेयरको साथमा लोकप्रिय भएको थियो।
+                        </p>
                     </div>
-                    
+
                 </div>
                 <div class="col-md-6 col-12">
-                    <div class="about-img"> 
+                    <div class="about-img">
                         <img src="./image/about-bg.jpg" alt="" class="h-100 w-100">
                     </div>
                 </div>
@@ -172,9 +237,122 @@
 
 
     </section>
-    <section class="bigepti">
+    <section class="bigepti mt-5">
         <div class="container">
-            <h2 class="text-center text-secondary font-weight-bold pt-5">प्रेस विज्ञप्ति</h2>
+            <nav>
+                <div class="nav nav-tabs" id="nav-tab" role="tablist">
+                    <a class="nav-link active" id="tab1" data-toggle="tab" href="#nav-1" role="tab"
+                        aria-controls="nav-1" aria-selected="true">दस्तावेजहरु</a>
+                    <a class="nav-link" id="tab2" data-toggle="tab" href="#nav-2" role="tab" aria-controls="nav-2"
+                        aria-selected="false">प्रेस विज्ञप्ति</a>
+
+                </div>
+            </nav>
+            <div class="tab-content" id="nav-tabContent">
+                <div class="tab-pane fade show active" id="nav-1" role="tabpanel" aria-labelledby="tab1">
+                    <div class="table-responsive">
+                        <table class="table table-hover mt-3">
+                            <thead>
+                                <tr>
+                                    <th scope="col">S.N</th>
+                                    <th scope="col">TItle</th>
+                                    <th scope="col">File Type</th>
+                                    <th scope="col">Date</th>
+                                    <th scope="col">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">1</th>
+                                    <td> <a href=""> जबज - जनताको बहुदलीय जनवाद, नेपाल कम्युनिष्ट कार्यक्रम र क्रान्तिको
+                                            सिद्धान्त </a></td>
+                                    <td>
+                                        <img src="./image/pdf.png" alt="" class="h-26">
+                                    </td>
+                                    <td>2020/12/12</td>
+                                    <td>
+                                        <div class="btn btn-view"><i class="fas fa-eye "></i></div>
+                                        <div class="btn btn-del"><i class="fas fa-cloud-download-alt "></i></div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">2</th>
+                                    <td> <a href=""> जबज - जनताको बहुदलीय जनवाद, नेपाल कम्युनिष्ट कार्यक्रम र क्रान्तिको
+                                            सिद्धान्त </a></td>
+                                    <td>
+                                        <img src="./image/pdf.png" alt="" class="h-26">
+                                    </td>
+                                    <td>2020/12/12</td>
+                                    <td>
+                                        <div class="btn btn-view"><i class="fas fa-eye "></i></div>
+                                        <div class="btn btn-del"><i class="fas fa-cloud-download-alt "></i></div>
+                                    </td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                        <div class="text-center mt-5">
+                            <div class="buttons ">
+
+                                <button class="cta-02 mx-auto"><span>read more</span></button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="tab-pane fade" id="nav-2" role="tabpanel" aria-labelledby="tab2">
+                    <div class="table-responsive">
+                        <table class="table table-hover mt-3">
+                            <thead>
+                                <tr>
+                                    <th scope="col">S.N</th>
+                                    <th scope="col">TItle</th>
+                                    <th scope="col">File Type</th>
+                                    <th scope="col">Date</th>
+                                    <th scope="col">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">1</th>
+                                    <td> <a href=""> जबज - जनताको बहुदलीय जनवाद, नेपाल कम्युनिष्ट कार्यक्रम र क्रान्तिको
+                                            सिद्धान्त </a></td>
+                                    <td>
+                                        <img src="./image/pdf.png" alt="" class="h-26">
+                                    </td>
+                                    <td>2020/12/12</td>
+                                    <td>
+                                        <div class="btn btn-view"><i class="fas fa-eye "></i></div>
+                                        <div class="btn btn-del"><i class="fas fa-cloud-download-alt "></i></div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">2</th>
+                                    <td> <a href=""> जबज - जनताको बहुदलीय जनवाद, नेपाल कम्युनिष्ट कार्यक्रम र क्रान्तिको
+                                            सिद्धान्त </a></td>
+                                    <td>
+                                        <img src="./image/pdf.png" alt="" class="h-26">
+                                    </td>
+                                    <td>2020/12/12</td>
+                                    <td>
+                                        <div class="btn btn-view"><i class="fas fa-eye "></i></div>
+                                        <div class="btn btn-del"><i class="fas fa-cloud-download-alt "></i></div>
+                                    </td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                        <div class="text-center mt-5">
+                            <div class="buttons ">
+
+                                <button class="cta-02 mx-auto"><span>read more</span></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <!-- <h2 class="text-center text-secondary font-weight-bold pt-5">प्रेस विज्ञप्ति</h2>
             <div class="swiper mySwiper1 mt-5">
                 <div class="swiper-wrapper">
                   <div class="swiper-slide">
@@ -222,146 +400,136 @@
                 </div>
                 <div class="text-center mt-5"> <button class="btn btn-secondary px-4 border-0">View All</button></div>
                
-            </div>
-          
+            </div> -->
+
         </div>
 
     </section>
-    <section class="about-section mt-5 pt-5 bg-white">
-        <div class="container">
-            <div class="row pb-5">
-                <div class="col-md-6 col-12">
-                    <div class="about-img"> 
-                        <img src="./image/prachanda_.png" alt="" class="h-400 d-flex mx-auto mt-4">
-                    </div>
-                </div>
-                <div class="col-md-6 col-12">
-                    <div class="mt-4">
-                        <h2 class="text-secondary font-weight-bold">केन्द्रिय प्रचार प्रसार बिभाग</h2>
-                    <p>
-                        नेपाल देशको उन्नति अनि नेपाली जनताको समग्र प्रगति नेपाली कांग्रेसको मुल अभिष्ट हो l वीपी कोइरालाको विचार, कैयन सहिदको बलिदान, हजारौं योद्धाको समर्पण र लाखौं सदस्यको अनवरत यात्रा हाम्रो त्यही अभिष्टमा केन्द्रित र लक्ष्यित छ | <br>
 
-                        वीपी संगै सुवर्ण शमशेर, गणेशमान सिंह, कृष्णप्रसाद भट्टराई, गिरिजाप्रसाद कोइराला र सुशील कोइरालाले विभिन्न कालखण्डमा यो पार्टीको र समग्र देशको नेतृत्व गर्नुभयो l उहाँहरुको नेतृत्वमा मुलुकले हासिल गरेको राजनैतिक र आर्थिक उपलब्धिको जगमा हामीले नेपाल देशको समृद्धि र खुसी प्राप्तिको यात्रालाई अघि बढाउनु छ |<br>
+    <section class="section-gallary bg-white mt-5 pb-5 ">
 
-                        राष्ट्रियता,लो कतन्त्र र समाजवादको सिद्धान्त एवं आदर्शप्रति अटुट आस्था, दृढ़ अडान र निरन्तर अभियानमा नेपाली कांग्रेस सदैब अविचलित रहनेछ |
-
-                        </p>
-                        <p>जगन्नाथ खतिवडा
-                                    <br>
-                            केन्द्रिय प्रचार प्रसार बिभाग</p>
-                    </div>
-                    
-                </div>
-               
-            </div>
-        </div>
-
-
-    </section>
-    <section class="section-gallary">
         <div class="container">
             <h2 class="text-center text-secondary font-weight-bold pt-5">फोटो ग्यालरी</h2>
             <div class="swiper mySwiper2 mt-5">
                 <div class="swiper-wrapper">
-                  <div class="swiper-slide">
-                    <div class="card" >
-                        <img class="card-img-top h-215" src="./image/slide001.png" alt="Card image cap">
-                        <div class="card-title  card-date p-1 text-white "> <small class="fs-12">सोमबार १९, पौष २०७८</small> </div>
-                        <div class="card-body text-left">
-                          <a class="card-text text-color">केन्द्रीय कार्यसमितिको दोस्रो बैठकको निर्णयहरू</a>
-                         
+                    <div class="swiper-slide">
+                        <div class="card">
+                            <img class="card-img-top h-215" src="./image/slide001.png" alt="Card image cap">
+
+                            <div class="card-body text-left">
+                                <a class="card-text text-color fs-16">केन्द्रीय कार्यसमितिको दोस्रो बैठकको निर्णयहरू</a>
+
+                            </div>
                         </div>
-                      </div>
-                  </div>
-                  <div class="swiper-slide">
-                    <div class="card" >
-                        <img class="card-img-top h-215" src="./image/slide001.png" alt="Card image cap">
-                        <div class="card-title  card-date p-1 text-white "> <small class="fs-12">सोमबार १९, पौष २०७८</small> </div>
-                        <div class="card-body text-left">
-                          <a class="card-text text-color">केन्द्रीय कार्यसमितिको दोस्रो बैठकको निर्णयहरू</a>
-                         
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card">
+                            <img class="card-img-top h-215" src="./image/slide001.png" alt="Card image cap">
+
+                            <div class="card-body text-left">
+                                <a class="card-text text-color fs-16">केन्द्रीय कार्यसमितिको दोस्रो बैठकको निर्णयहरू</a>
+
+                            </div>
                         </div>
-                      </div>
-                  </div>
-                  <div class="swiper-slide">
-                    <div class="card" >
-                        <img class="card-img-top h-215" src="./image/slide001.png" alt="Card image cap">
-                        <div class="card-title  card-date p-1 text-white "> <small class="fs-12">सोमबार १९, पौष २०७८</small> </div>
-                        <div class="card-body text-left">
-                          <a class="card-text text-color">केन्द्रीय कार्यसमितिको दोस्रो बैठकको निर्णयहरू</a>
-                         
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card">
+                            <img class="card-img-top h-215" src="./image/slide001.png" alt="Card image cap">
+
+                            <div class="card-body text-left">
+                                <a class="card-text text-color fs-16">केन्द्रीय कार्यसमितिको दोस्रो बैठकको निर्णयहरू</a>
+
+                            </div>
                         </div>
-                      </div>
-                  </div>
-                  <div class="swiper-slide">
-                    <div class="card" >
-                        <img class="card-img-top h-215" src="./image/slide001.png" alt="Card image cap">
-                        <div class="card-title  card-date p-1 text-white "> <small class="fs-12">सोमबार १९, पौष २०७८</small> </div>
-                        <div class="card-body text-left">
-                          <a class="card-text text-color">केन्द्रीय कार्यसमितिको दोस्रो बैठकको निर्णयहरू</a>
-                         
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card">
+                            <img class="card-img-top h-215" src="./image/slide001.png" alt="Card image cap">
+
+                            <div class="card-body text-left">
+                                <a class="card-text text-color fs-16">केन्द्रीय कार्यसमितिको दोस्रो बैठकको निर्णयहरू</a>
+
+                            </div>
                         </div>
-                      </div>
-                  </div>
-                 
-                  
+                    </div>
+
+
                 </div>
-                <div class="text-center mt-5"> <button class="btn btn-secondary px-4 border-0">View All</button></div>
-               
+                <div class="text-center mt-5">
+                    <div class="buttons ">
+
+                        <button class="cta-02 mx-auto"><span>read more</span></button>
+                    </div>
+                </div>
+
             </div>
-          
+
         </div>
     </section>
-    <footer class="bg-dark">
+    <footer>
+        <div id="color-overlay"></div>
         <div class="container">
-            <div class="row pt-3">
+            <div class="row pt-5">
                 <div class="col-md-4 col-sm-6 col-12">
-                    <div class="footer-logo text-white">
-                        <img src="./image/Communist_Party_of_Nepal_(Unified_Socialist)_logo.png" alt="" class="h-140 d-flex mx-auto">
-                        <p class=" fs-12">नेपाल कम्युनिष्ट पार्टी को नाममा पहिलो पर्चा २००६ बैशाख १२ प्रकाशन गरेर नेपाल कम्युनिष्ट पार्टीको गर्भाधान भयो । बैशाख १८ गते पार्टीको संस्थापक महामन्त्री कमरेड पुष्पलाललाई चयन गर्दै, कमरेड निरञ्जन गोविन्द वैद्य, कमरेड नारायण विलास जोशी, कमरेड नरबहादुर कर्माचार्य र दुर्गादेवी श्रेष्ठ संस्थापक सदस्य भए |</p>
+                    <div class="text-white">
+                        <h5 class=" font-weight-bold underline"> हाम्रो बारेमा</h5>
+                        <div class=" fs-14 mt-4">नेपाल कम्युनिष्ट पार्टी को नाममा पहिलो पर्चा २००६ बैशाख १२ प्रकाशन गरेर
+                            नेपाल कम्युनिष्ट पार्टीको गर्भाधान भयो । बैशाख १८ गते पार्टीको संस्थापक महामन्त्री कमरेड
+                            पुष्पलाललाई चयन गर्दै, कमरेड निरञ्जन गोविन्द वैद्य, कमरेड नारायण विलास जोशी, कमरेड नरबहादुर
+                            कर्माचार्य र दुर्गादेवी श्रेष्ठ संस्थापक सदस्य भए |</div>
                     </div>
                 </div>
                 <div class="col-md-4 col-sm-6 col-12">
                     <div class="text-white">
-                      <h5 class="text-secondary">ताजा पोष्टहरू</h5>  
-                   <ul type="square" class="ml-0 pl-0 ">
-                       <li> <a href="" class="text-white fs-12">नेपाल कम्युनिष्ट पार्टी दर्ताका लागि ओली र प्रचण्डले दिए निवेदन, नाममा अण्डरलाइन </a> </li>
-                       <li> <a href="" class="text-white fs-12">नेपाल कम्युनिष्ट पार्टीका नाममा अनुचित गतिविधि नगर्न विप्लवलाई चेतावनी </a> </li>
-                       <li> <a href="" class="text-white fs-12">नेपाल कम्युनिष्ट पार्टीको संसदीय दलको नेता बने ओली </a> </li>
-                       <li> <a href="" class="text-white fs-12">नेपाल कम्युनिष्ट पार्टी माक्र्सवादीका अध्यक्ष ज्ञवालीको निधन </a> </li>
-                   </ul>
+                        <h5 class=" font-weight-bold underline">ताजा पोष्टहरू</h5>
+                        <ul type="square" class="ml-0 pl-0  mt-4">
+                            <li> <a href="" class="text-white fs-14">नेपाल कम्युनिष्ट पार्टी दर्ताका लागि ओली र
+                                    प्रचण्डले दिए निवेदन, नाममा अण्डरलाइन </a> </li>
+                            <li> <a href="" class="text-white fs-14">नेपाल कम्युनिष्ट पार्टीका नाममा अनुचित गतिविधि
+                                    नगर्न विप्लवलाई चेतावनी </a> </li>
+                            <li> <a href="" class="text-white fs-14">नेपाल कम्युनिष्ट पार्टीको संसदीय दलको नेता बने ओली
+                                </a> </li>
+                            <li> <a href="" class="text-white fs-14">नेपाल कम्युनिष्ट पार्टी माक्र्सवादीका अध्यक्ष
+                                    ज्ञवालीको निधन </a> </li>
+                        </ul>
                     </div>
-                    
+
                 </div>
                 <div class="col-md-4 col-sm-6 col-12">
                     <div class="text-white">
-                        <h5 class="text-secondary"> सम्पर्क</h5>  
-                     <ul type="square" class="ml-0 pl-0 " style="list-style: none;">
-                         <li> <div class="address d-flex align-items-center mt-2">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <div class=" ml-2 fs-12">Ena Baha Marg, Kathmandu</div>
-                        </div>
-                        </li>
-                         <li> <div class="mail d-flex align-items-center  mt-2">
-                            <i class="fas fa-paper-plane"></i>
-                            <div class="ml-2 fs-12">info@cpnus.org.np</div>
-                        </div>  </li>
-                        <li><div class="social-links d-flex align-items-center mt-2">
-                            <i class="fab fa-facebook-f"></i>
-                            <i class="fab fa-skype"></i>
-                            <i class="fab fa-twitter"></i>
-                            <i class="fab fa-google"></i>
-                        </div></li>
-                        
-                     </ul>
-                      </div>
+                        <h5 class="font-weight-bold underline"> सम्पर्क</h5>
+                        <ul type="square" class="ml-0 pl-0 mt-4 " style="list-style: none;">
+                            <li>
+                                <div class="address d-flex align-items-center mt-2">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <div class=" ml-2 fs-14">Ena Baha Marg, Kathmandu</div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="mail d-flex align-items-center  mt-2">
+                                    <i class="fas fa-paper-plane"></i>
+                                    <div class="ml-2 fs-14">info@cpnus.org.np</div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="social-links d-flex align-items-center mt-2">
+                                    <i class="fab fa-facebook-f"></i>
+                                    <i class="fab fa-skype"></i>
+                                    <i class="fab fa-twitter"></i>
+                                    <i class="fab fa-google"></i>
+                                </div>
+                            </li>
+
+                        </ul>
+                    </div>
                 </div>
             </div>
             <div class="copyright text-center">
-                <small class="fs-12 text-white ">Copyright © 2010-2022 Communist Party of Nepal(Unified Socialist)</small>
+                <small class="fs-12 text-white ">Copyright © 2010-2022 Communist Party of Nepal(Unified
+                    Socialist)</small>
             </div>
         </div>
-        
+
     </footer>
 
 
