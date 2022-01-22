@@ -298,6 +298,10 @@ nav li.nav-item:hover {
   transition: all 0.25s ease-in;
   cursor: pointer;
 }
+.topic.card svg{
+    display: flex;
+    margin: auto;
+}
 
 .topic.card:hover {
   background-color: var(--secondary-color);
@@ -311,7 +315,7 @@ nav li.nav-item:hover {
   -moz-box-shadow: 0px 0px 10px 0px rgba(198, 0, 0, 1);
   box-shadow: 0px 0px 10px 0px rgba(198, 0, 0, 1);
 }
-.topic.card:hover i,
+.topic.card:hover i,.topic.card:hover svg,
 .topic.card:hover h5 {
   color: var(--white-color);
 }
@@ -823,3 +827,8 @@ height: 90px;
   .dropdown-menu > li:hover > .dropdown-submenu {
     display: block;
   }
+  .dropdown-item:active {
+  
+    background-color: var(--secondary-color);
+}
+
