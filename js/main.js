@@ -91,3 +91,6 @@ var swiper = new Swiper(".mySwiper2", {
         (t = a.find(r)).length && t.removeClass("show")
     })
 }()
+
+
+   
