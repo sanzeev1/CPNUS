@@ -1018,3 +1018,9 @@ a.list-group-item.active:focus {
 .clear {
   clear: both;
 }
+.btn-contact{
+  background-color: #335996 !important;
+  border: none;
+  padding: 10px;
+  border-radius: 7px;
+}
